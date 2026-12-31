@@ -34,7 +34,7 @@ importers:
         version: 9.39.5(jiti@2.7.0)
       eslint-config-prettier:
         specifier: ^10.0.2
-        version: 10.2.0(eslint@9.39.5(jiti@2.7.0))
+        version: 10.3.0(eslint@9.39.5(jiti@2.7.0))
       eslint-config-xo:
         specifier: ^9.0.0
         version: 9.0.0(@types/eslint@9.6.1)(@typescript-eslint/parser@8.58.2(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0))(prettier@3.10.3)(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)
@@ -61,7 +61,7 @@ importers:
         version: 5.1.0(eslint@9.39.5(jiti@2.7.0))
       eslint-plugin-prettier:
         specifier: ^5.2.3
-        version: 5.5.7(@types/eslint@9.6.1)(eslint-config-prettier@10.2.0(eslint@9.39.5(jiti@2.7.0)))(eslint@9.39.5(jiti@2.7.0))(prettier@3.10.3)
+        version: 5.5.7(@types/eslint@9.6.1)(eslint-config-prettier@10.3.0(eslint@9.39.5(jiti@2.7.0)))(eslint@9.39.5(jiti@2.7.0))(prettier@3.10.3)
       eslint-plugin-promise:
         specifier: ^7.2.1
         version: 7.3.0(eslint@9.39.5(jiti@2.7.0))
@@ -2504,8 +2504,8 @@ packages:
     peerDependencies:
       eslint: '>=6.0.0'
 
-  eslint-config-prettier@10.2.0:
-    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
+  eslint-config-prettier@10.3.0:
+    resolution: {integrity: sha512-eJ3JpQvSw06A4l9S+W+XrOV7ZvDRACHJHibU232CvdU++1dZ5LlbSwi6zbsajrloLpF8TX4uxCTIskIRVeKClQ==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -7751,7 +7751,7 @@ snapshots:
       eslint: 9.39.5(jiti@2.7.0)
       semver: 7.8.6
 
-  eslint-config-prettier@10.2.0(eslint@9.39.5(jiti@2.7.0)):
+  eslint-config-prettier@10.3.0(eslint@9.39.5(jiti@2.7.0)):
     dependencies:
       eslint: 9.39.5(jiti@2.7.0)
 
@@ -7799,7 +7799,7 @@ snapshots:
       '@stylistic/eslint-plugin': 6.1.0(eslint@9.39.5(jiti@2.7.0))
       confusing-browser-globals: 1.0.11
       eslint: 9.39.5(jiti@2.7.0)
-      eslint-config-prettier: 10.2.0(eslint@9.39.5(jiti@2.7.0))
+      eslint-config-prettier: 10.3.0(eslint@9.39.5(jiti@2.7.0))
       eslint-cssicorn: 0.3.0(@eslint/css@2.0.1)(eslint@9.39.5(jiti@2.7.0))
       eslint-import-resolver-typescript: 4.4.6(@typescript-eslint/utils@8.75.0(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.58.2(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0)))(eslint@9.39.5(jiti@2.7.0))
       eslint-node-test: 1.0.1(eslint@9.39.5(jiti@2.7.0))
@@ -7807,7 +7807,7 @@ snapshots:
       eslint-plugin-import-x: 4.20.5(@typescript-eslint/parser@8.58.2(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0))
       eslint-plugin-jsdoc: 65.8.0(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3)
       eslint-plugin-n: 18.6.0(eslint@9.39.5(jiti@2.7.0))(ts-declaration-location@1.0.7(typescript@5.9.3))(typescript@5.9.3)
-      eslint-plugin-prettier: 5.5.7(@types/eslint@9.6.1)(eslint-config-prettier@10.2.0(eslint@9.39.5(jiti@2.7.0)))(eslint@9.39.5(jiti@2.7.0))(prettier@3.10.3)
+      eslint-plugin-prettier: 5.5.7(@types/eslint@9.6.1)(eslint-config-prettier@10.3.0(eslint@9.39.5(jiti@2.7.0)))(eslint@9.39.5(jiti@2.7.0))(prettier@3.10.3)
       eslint-plugin-regexp: 3.3.3(eslint@9.39.5(jiti@2.7.0))
       eslint-plugin-unicorn: 81.0.1(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3)
       globals: 17.15.1
@@ -8049,7 +8049,7 @@ snapshots:
       - supports-color
       - typescript
 
-  eslint-plugin-prettier@5.5.7(@types/eslint@9.6.1)(eslint-config-prettier@10.2.0(eslint@9.39.5(jiti@2.7.0)))(eslint@9.39.5(jiti@2.7.0))(prettier@3.10.3):
+  eslint-plugin-prettier@5.5.7(@types/eslint@9.6.1)(eslint-config-prettier@10.3.0(eslint@9.39.5(jiti@2.7.0)))(eslint@9.39.5(jiti@2.7.0))(prettier@3.10.3):
     dependencies:
       eslint: 9.39.5(jiti@2.7.0)
       prettier: 3.10.3
@@ -8057,7 +8057,7 @@ snapshots:
       synckit: 0.12.3
     optionalDependencies:
       '@types/eslint': 9.6.1
-      eslint-config-prettier: 10.2.0(eslint@9.39.5(jiti@2.7.0))
+      eslint-config-prettier: 10.3.0(eslint@9.39.5(jiti@2.7.0))
 
   eslint-plugin-promise@7.2.1(eslint@9.39.5(jiti@2.7.0)):
     dependencies:
